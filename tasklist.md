@@ -7,3 +7,8 @@ My To-Do List
     5. Form or join study groups
     6. Schedule weekly coding practice sessions
     7. Back up all project files and code repositories (testing)
+    8. Attend at least one tech workshop
+    9. Track grades regularly
+    10. Build a personal portfolio project
+    11. Apply for internships and certification
+    12. Conduct a mid-semester review
